@@ -1,4 +1,4 @@
-package com.termux.app;
+package com.zakaria.terminal.app;
 
 import android.app.Notification;
 import android.app.NotificationManager;
@@ -9,29 +9,29 @@ import android.os.Binder;
 import android.os.Build;
 import android.os.IBinder;
 
-import com.termux.R;
-import com.termux.shared.data.DataUtils;
-import com.termux.shared.data.IntentUtils;
-import com.termux.shared.termux.plugins.TermuxPluginUtils;
-import com.termux.shared.termux.file.TermuxFileUtils;
-import com.termux.shared.file.filesystem.FileType;
-import com.termux.shared.errors.Errno;
-import com.termux.shared.errors.Error;
-import com.termux.shared.termux.TermuxConstants;
-import com.termux.shared.termux.TermuxConstants.TERMUX_APP.RUN_COMMAND_SERVICE;
-import com.termux.shared.termux.TermuxConstants.TERMUX_APP.TERMUX_SERVICE;
-import com.termux.shared.file.FileUtils;
-import com.termux.shared.logger.Logger;
-import com.termux.shared.notification.NotificationUtils;
-import com.termux.shared.shell.command.ExecutionCommand;
-import com.termux.shared.shell.command.ExecutionCommand.Runner;
+import com.zakaria.terminal.R;
+import com.zakaria.terminal.shared.data.DataUtils;
+import com.zakaria.terminal.shared.data.IntentUtils;
+import com.zakaria.terminal.shared.termux.plugins.TermuxPluginUtils;
+import com.zakaria.terminal.shared.termux.file.TermuxFileUtils;
+import com.zakaria.terminal.shared.file.filesystem.FileType;
+import com.zakaria.terminal.shared.errors.Errno;
+import com.zakaria.terminal.shared.errors.Error;
+import com.zakaria.terminal.shared.termux.TermuxConstants;
+import com.zakaria.terminal.shared.termux.TermuxConstants.TERMUX_APP.RUN_COMMAND_SERVICE;
+import com.zakaria.terminal.shared.termux.TermuxConstants.TERMUX_APP.TERMUX_SERVICE;
+import com.zakaria.terminal.shared.file.FileUtils;
+import com.zakaria.terminal.shared.logger.Logger;
+import com.zakaria.terminal.shared.notification.NotificationUtils;
+import com.zakaria.terminal.shared.shell.command.ExecutionCommand;
+import com.zakaria.terminal.shared.shell.command.ExecutionCommand.Runner;
 
 /**
  * A service that receives {@link RUN_COMMAND_SERVICE#ACTION_RUN_COMMAND} intent from third party apps and
  * plugins that contains info on command execution and forwards the extras to {@link TermuxService}
  * for the actual execution.
  *
- * Check https://github.com/termux/termux-app/wiki/RUN_COMMAND-Intent for more info.
+ * Check https://github.com.zakaria.terminal/termux-app/wiki/RUN_COMMAND-Intent for more info.
  */
 public class RunCommandService extends Service {
 

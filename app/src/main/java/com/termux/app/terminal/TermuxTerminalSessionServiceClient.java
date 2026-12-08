@@ -1,14 +1,14 @@
-package com.termux.app.terminal;
+package com.zakaria.terminal.app.terminal;
 
 import android.app.Service;
 
 import androidx.annotation.NonNull;
 
-import com.termux.app.TermuxService;
-import com.termux.shared.termux.shell.command.runner.terminal.TermuxSession;
-import com.termux.shared.termux.terminal.TermuxTerminalSessionClientBase;
-import com.termux.terminal.TerminalSession;
-import com.termux.terminal.TerminalSessionClient;
+import com.zakaria.terminal.app.TermuxService;
+import com.zakaria.terminal.shared.termux.shell.command.runner.terminal.TermuxSession;
+import com.zakaria.terminal.shared.termux.terminal.TermuxTerminalSessionClientBase;
+import com.zakaria.terminal.terminal.TerminalSession;
+import com.zakaria.terminal.terminal.TerminalSessionClient;
 
 /** The {@link TerminalSessionClient} implementation that may require a {@link Service} for its interface methods. */
 public class TermuxTerminalSessionServiceClient extends TermuxTerminalSessionClientBase {

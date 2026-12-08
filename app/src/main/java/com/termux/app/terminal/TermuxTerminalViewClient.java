@@ -1,4 +1,4 @@
-package com.termux.app.terminal;
+package com.zakaria.terminal.app.terminal;
 
 import android.annotation.SuppressLint;
 import android.app.AlertDialog;
@@ -17,32 +17,32 @@ import android.widget.EditText;
 import android.widget.ListView;
 import android.widget.Toast;
 
-import com.termux.R;
-import com.termux.app.TermuxActivity;
-import com.termux.shared.file.FileUtils;
-import com.termux.shared.interact.MessageDialogUtils;
-import com.termux.shared.interact.ShareUtils;
-import com.termux.shared.shell.ShellUtils;
-import com.termux.shared.termux.TermuxBootstrap;
-import com.termux.shared.termux.terminal.TermuxTerminalViewClientBase;
-import com.termux.shared.termux.extrakeys.SpecialButton;
-import com.termux.shared.android.AndroidUtils;
-import com.termux.shared.termux.TermuxConstants;
-import com.termux.shared.activities.ReportActivity;
-import com.termux.shared.models.ReportInfo;
-import com.termux.app.models.UserAction;
-import com.termux.app.terminal.io.KeyboardShortcut;
-import com.termux.shared.termux.settings.properties.TermuxPropertyConstants;
-import com.termux.shared.data.DataUtils;
-import com.termux.shared.logger.Logger;
-import com.termux.shared.markdown.MarkdownUtils;
-import com.termux.shared.termux.TermuxUtils;
-import com.termux.shared.termux.data.TermuxUrlUtils;
-import com.termux.shared.view.KeyboardUtils;
-import com.termux.shared.view.ViewUtils;
-import com.termux.terminal.KeyHandler;
-import com.termux.terminal.TerminalEmulator;
-import com.termux.terminal.TerminalSession;
+import com.zakaria.terminal.R;
+import com.zakaria.terminal.app.TermuxActivity;
+import com.zakaria.terminal.shared.file.FileUtils;
+import com.zakaria.terminal.shared.interact.MessageDialogUtils;
+import com.zakaria.terminal.shared.interact.ShareUtils;
+import com.zakaria.terminal.shared.shell.ShellUtils;
+import com.zakaria.terminal.shared.termux.TermuxBootstrap;
+import com.zakaria.terminal.shared.termux.terminal.TermuxTerminalViewClientBase;
+import com.zakaria.terminal.shared.termux.extrakeys.SpecialButton;
+import com.zakaria.terminal.shared.android.AndroidUtils;
+import com.zakaria.terminal.shared.termux.TermuxConstants;
+import com.zakaria.terminal.shared.activities.ReportActivity;
+import com.zakaria.terminal.shared.models.ReportInfo;
+import com.zakaria.terminal.app.models.UserAction;
+import com.zakaria.terminal.app.terminal.io.KeyboardShortcut;
+import com.zakaria.terminal.shared.termux.settings.properties.TermuxPropertyConstants;
+import com.zakaria.terminal.shared.data.DataUtils;
+import com.zakaria.terminal.shared.logger.Logger;
+import com.zakaria.terminal.shared.markdown.MarkdownUtils;
+import com.zakaria.terminal.shared.termux.TermuxUtils;
+import com.zakaria.terminal.shared.termux.data.TermuxUrlUtils;
+import com.zakaria.terminal.shared.view.KeyboardUtils;
+import com.zakaria.terminal.shared.view.ViewUtils;
+import com.zakaria.terminal.terminal.KeyHandler;
+import com.zakaria.terminal.terminal.TerminalEmulator;
+import com.zakaria.terminal.terminal.TerminalSession;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -152,7 +152,7 @@ public class TermuxTerminalViewClient extends TermuxTerminalViewClientBase {
     }
 
     /**
-     * Should be called when {@link com.termux.view.TerminalView#mEmulator} is set
+     * Should be called when {@link com.zakaria.terminal.view.TerminalView#mEmulator} is set
      */
     @Override
     public void onEmulatorSet() {
@@ -271,7 +271,7 @@ public class TermuxTerminalViewClient extends TermuxTerminalViewClientBase {
                 doPaste();
             } else if (unicodeChar == '+' || e.getUnicodeChar(KeyEvent.META_SHIFT_ON) == '+') {
                 // We also check for the shifted char here since shift may be required to produce '+',
-                // see https://github.com/termux/termux-api/issues/2
+                // see https://github.com.zakaria.terminal/termux-api/issues/2
                 changeFontSize(true);
             } else if (unicodeChar == '-') {
                 changeFontSize(false);
@@ -678,7 +678,7 @@ public class TermuxTerminalViewClient extends TermuxTerminalViewClientBase {
         String transcriptText = ShellUtils.getTerminalSessionTranscriptText(session, false, true);
         if (transcriptText == null) return;
 
-        // See https://github.com/termux/termux-app/issues/1166.
+        // See https://github.com.zakaria.terminal/termux-app/issues/1166.
         transcriptText = DataUtils.getTruncatedCommandOutput(transcriptText, DataUtils.TRANSACTION_SIZE_LIMIT_IN_BYTES, false, true, false).trim();
         ShareUtils.shareText(mActivity, mActivity.getString(R.string.title_share_transcript),
             transcriptText, mActivity.getString(R.string.title_share_transcript_with));
@@ -735,8 +735,8 @@ public class TermuxTerminalViewClient extends TermuxTerminalViewClientBase {
 
         MessageDialogUtils.showMessage(mActivity, TermuxConstants.TERMUX_APP_NAME + " Report Issue",
             mActivity.getString(R.string.msg_add_termux_debug_info),
-            mActivity.getString(com.termux.shared.R.string.action_yes), (dialog, which) -> reportIssueFromTranscript(transcriptText, true),
-            mActivity.getString(com.termux.shared.R.string.action_no), (dialog, which) -> reportIssueFromTranscript(transcriptText, false),
+            mActivity.getString(com.zakaria.terminal.shared.R.string.action_yes), (dialog, which) -> reportIssueFromTranscript(transcriptText, true),
+            mActivity.getString(com.zakaria.terminal.shared.R.string.action_no), (dialog, which) -> reportIssueFromTranscript(transcriptText, false),
             null);
     }
 

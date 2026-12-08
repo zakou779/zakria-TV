@@ -1,4 +1,4 @@
-package com.termux.app.terminal.io;
+package com.zakaria.terminal.app.terminal.io;
 
 import android.annotation.SuppressLint;
 import android.view.Gravity;
@@ -7,16 +7,16 @@ import android.view.View;
 import androidx.annotation.NonNull;
 import androidx.drawerlayout.widget.DrawerLayout;
 
-import com.termux.app.TermuxActivity;
-import com.termux.app.terminal.TermuxTerminalSessionActivityClient;
-import com.termux.app.terminal.TermuxTerminalViewClient;
-import com.termux.shared.logger.Logger;
-import com.termux.shared.termux.extrakeys.ExtraKeysConstants;
-import com.termux.shared.termux.extrakeys.ExtraKeysInfo;
-import com.termux.shared.termux.settings.properties.TermuxPropertyConstants;
-import com.termux.shared.termux.settings.properties.TermuxSharedProperties;
-import com.termux.shared.termux.terminal.io.TerminalExtraKeys;
-import com.termux.view.TerminalView;
+import com.zakaria.terminal.app.TermuxActivity;
+import com.zakaria.terminal.app.terminal.TermuxTerminalSessionActivityClient;
+import com.zakaria.terminal.app.terminal.TermuxTerminalViewClient;
+import com.zakaria.terminal.shared.logger.Logger;
+import com.zakaria.terminal.shared.termux.extrakeys.ExtraKeysConstants;
+import com.zakaria.terminal.shared.termux.extrakeys.ExtraKeysInfo;
+import com.zakaria.terminal.shared.termux.settings.properties.TermuxPropertyConstants;
+import com.zakaria.terminal.shared.termux.settings.properties.TermuxSharedProperties;
+import com.zakaria.terminal.shared.termux.terminal.io.TerminalExtraKeys;
+import com.zakaria.terminal.view.TerminalView;
 
 import org.json.JSONException;
 

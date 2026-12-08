@@ -1,4 +1,4 @@
-package com.termux.app.terminal.io;
+package com.zakaria.terminal.app.terminal.io;
 
 public class KeyboardShortcut {
 

@@ -1,4 +1,4 @@
-package com.termux.app.api.file;
+package com.zakaria.terminal.app.api.file;
 
 import android.content.Context;
 import android.content.Intent;
@@ -10,21 +10,21 @@ import android.util.Patterns;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
-import com.termux.R;
-import com.termux.shared.android.PackageUtils;
-import com.termux.shared.data.DataUtils;
-import com.termux.shared.data.IntentUtils;
-import com.termux.shared.net.uri.UriUtils;
-import com.termux.shared.interact.MessageDialogUtils;
-import com.termux.shared.net.uri.UriScheme;
-import com.termux.shared.termux.interact.TextInputDialogUtils;
-import com.termux.shared.termux.TermuxConstants;
-import com.termux.shared.termux.TermuxConstants.TERMUX_APP;
-import com.termux.shared.termux.TermuxConstants.TERMUX_APP.TERMUX_SERVICE;
-import com.termux.app.TermuxService;
-import com.termux.shared.logger.Logger;
-import com.termux.shared.termux.settings.properties.TermuxAppSharedProperties;
-import com.termux.shared.termux.settings.properties.TermuxPropertyConstants;
+import com.zakaria.terminal.R;
+import com.zakaria.terminal.shared.android.PackageUtils;
+import com.zakaria.terminal.shared.data.DataUtils;
+import com.zakaria.terminal.shared.data.IntentUtils;
+import com.zakaria.terminal.shared.net.uri.UriUtils;
+import com.zakaria.terminal.shared.interact.MessageDialogUtils;
+import com.zakaria.terminal.shared.net.uri.UriScheme;
+import com.zakaria.terminal.shared.termux.interact.TextInputDialogUtils;
+import com.zakaria.terminal.shared.termux.TermuxConstants;
+import com.zakaria.terminal.shared.termux.TermuxConstants.TERMUX_APP;
+import com.zakaria.terminal.shared.termux.TermuxConstants.TERMUX_APP.TERMUX_SERVICE;
+import com.zakaria.terminal.app.TermuxService;
+import com.zakaria.terminal.shared.logger.Logger;
+import com.zakaria.terminal.shared.termux.settings.properties.TermuxAppSharedProperties;
+import com.zakaria.terminal.shared.termux.settings.properties.TermuxPropertyConstants;
 
 import java.io.ByteArrayInputStream;
 import java.io.File;

@@ -1,4 +1,4 @@
-package com.termux.filepicker;
+package com.zakaria.terminal.filepicker;
 
 import android.content.res.AssetFileDescriptor;
 import android.database.Cursor;
@@ -11,8 +11,8 @@ import android.provider.DocumentsContract.Root;
 import android.provider.DocumentsProvider;
 import android.webkit.MimeTypeMap;
 
-import com.termux.R;
-import com.termux.shared.termux.TermuxConstants;
+import com.zakaria.terminal.R;
+import com.zakaria.terminal.shared.termux.TermuxConstants;
 
 import java.io.File;
 import java.io.FileNotFoundException;
