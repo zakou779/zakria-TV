@@ -241,3 +241,4 @@ afterEvaluate {
         variant.javaCompileProvider.get().dependsOn(downloadBootstraps)
     }
 }
+android { defaultConfig { applicationId "com.zakaria.terminal" } }
